@@ -46,6 +46,8 @@
       href: install/one-time.md
     - name: Enterprise / Air-Gapped
       href: install/air-gapped.md
+    - name: Windows / Dell (Tiếng Việt)
+      href: install/windows-vi.md
 
 # How-to guides
 - name: How to
