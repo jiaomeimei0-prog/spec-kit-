@@ -65,6 +65,7 @@ Run directly without installing — see the [One-time usage (uvx)](install/one-t
 - **PyPI** — see the [PyPI installation guide](install/pypi.md)
 - **pipx** — see the [pipx installation guide](install/pipx.md)
 - **Enterprise / Air-Gapped** — see the [air-gapped installation guide](install/air-gapped.md)
+- **Windows / Dell (Tiếng Việt)** — see the [Vietnamese Windows installation guide](install/windows-vi.md)
 
 ### Specify Integration
 

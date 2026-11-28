@@ -39,6 +39,8 @@ brew install uv
 winget install --id=astral-sh.uv -e
 ```
 
+For a full Vietnamese step-by-step on Dell / Windows (Python, Git, uv, Spec Kit, UTF-8), see [Windows / Dell (Tiếng Việt)](./windows-vi.md).
+
 ### Windows — Scoop
 
 ```powershell
